@@ -78,7 +78,7 @@ conda install -c conda-forge r-base r-stringi r-openssl r-remotes
    - Type the following commands into the terminal and press Enter:
 
      ```bash
-     R -e "if (!requireNamespace('remotes', quietly = TRUE)) install.packages('remotes'); remotes::install_github('henrichung/epitope_tag')"
+     R -e "if (!requireNamespace('remotes', quietly = TRUE)) install.packages('remotes'); remotes::install_github('FriedbergLab/EpicTope')"
      ```
 
    - The `R -e` command allows you to execute R commands directly from the command line. The command above first checks if the "remotes" package is installed. If it's not, it will install it. Then it uses the "remotes" package to install the Epictope R package from GitHub.
@@ -106,22 +106,22 @@ Now you are ready to execute the `wget` commands to download the Epictope workfl
 
 Download "single_score.R":
 ```bash
-wget "https://raw.githubusercontent.com/henrichung/epitope_tag/main/scripts/single_score.R" 
+wget "https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/scripts/single_score.R" 
 ```
 
 Download "plot_scores.R":
 ```bash
-wget "https://raw.githubusercontent.com/henrichung/epitope_tag/main/scripts/plot_scores.R" 
+wget "https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/scripts/plot_scores.R" 
 ```
 
 Download "install.R":
 ```bash
-wget "https://raw.githubusercontent.com/henrichung/epitope_tag/main/scripts/install.R" 
+wget "https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/scripts/install.R" 
 ```
 
 Download "config_defaults.R":
 ```bash
-wget "https://raw.githubusercontent.com/henrichung/epitope_tag/main/scripts/config_defaults.R" 
+wget "https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/scripts/config_defaults.R" 
 ```
 
 
