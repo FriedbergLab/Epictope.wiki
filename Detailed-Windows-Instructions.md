@@ -5,7 +5,7 @@ Epictope installation requires installation of BLAST, MUSCLE, DSSP, and R, as we
 1: Download the anaconda installer
 - Go to the [Anaconda website](https://www.anaconda.com/) and download the Anaconda installer for Windows.
 
-![Anaconda Website](https://raw.githubusercontent.com/henrichung/epitope_tag/main/images/anaconda_website.png)
+![Anaconda Website](https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/images/anaconda_website.png)
 
 2: Run the installer
 - Go to your Downloads folder and double-click the installer to launch.
@@ -18,7 +18,7 @@ Epictope installation requires installation of BLAST, MUSCLE, DSSP, and R, as we
 - Choose whether to add Anaconda to your PATH environment variable or register Anaconda as your default Python. We don’t recommend adding Anaconda to your PATH environment variable, since this can interfere with other software. Instead, use Anaconda software by opening Anaconda Navigator or the Anaconda Prompt from the Start Menu.
 - Click Install. 
 
-![Anaconda Install](https://raw.githubusercontent.com/henrichung/epitope_tag/main/images/anaconda_install.png)
+![Anaconda Install](https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/images/anaconda_install.png)
 
 4: Complete the installation
 - Click Next.
@@ -75,7 +75,7 @@ Remember, the Command Prompt and the Anaconda Prompt are case sensitive. Be sure
    - Use the `curl` command to download the `epictope_install.bat` file from the provided URL. The `-o` option is used to specify the output file name. Enter the following command and press Enter:
 
      ```bash
-     curl -o epictope_install.bat https://raw.githubusercontent.com/henrichung/epitope_tag/main/install/windows/epictope_install.bat
+     curl -o epictope_install.bat https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/install/windows/epictope_install.bat
      ```
 
    - Wait for the download to complete. Once it's done, the file `epictope_install.bat` should be saved in your project directory.
@@ -104,7 +104,7 @@ If "epictope_install.bat" does not work. Epictope dependencies can be installed 
 
 1. Downloading the YAML File
 
-   - Begin by downloading the `epictope_environment_windows.yml` file. You can use the following link to download it: [epictope_environment_windows.yml](https://github.com/henrichung/epitope_tag/blob/main/install/windows/epictope_environment_windows.yml).
+   - Begin by downloading the `epictope_environment_windows.yml` file. You can use the following link to download it: [epictope_environment_windows.yml](https://github.com/FriedbergLab/EpicTope/blob/main/install/windows/epictope_environment_windows.yml).
    - Click on the link, which will take you to the file's content on the GitHub page. Right-click on the download icon on the upper right hand corner and save the file to `C:\Users\YourUsername\Desktop\Epictope`
 
 2. Creating the Conda Environment and Installing Packages
@@ -207,7 +207,7 @@ Please be patient during the installation process. Some steps may take a few min
    - Type the following commands into the Anaconda Prompt and press Enter:
 
      ```bash
-     R -e "if (!requireNamespace('remotes', quietly = TRUE)) install.packages('remotes'); remotes::install_github('henrichung/epitope_tag')"
+     R -e "if (!requireNamespace('remotes', quietly = TRUE)) install.packages('remotes'); remotes::install_github('FriedbergLab/EpicTope')"
      ```
 
    - The `R -e` command allows you to execute R commands directly from the command line. The command above first checks if the "remotes" package is installed. If it's not, it will install it. Then it uses the "remotes" package to install the Epictope R package from GitHub.
@@ -235,22 +235,22 @@ Now you are ready to execute the `curl` commands to download the Epictope workfl
 
 Download "single_score.R":
 ```bash
-curl -o "single_score.R" "https://raw.githubusercontent.com/henrichung/epitope_tag/main/scripts/single_score.R"
+curl -o "single_score.R" "https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/scripts/single_score.R"
 ```
 
 Download "plot_scores.R":
 ```bash
-curl -o "plot_scores.R" "https://github.com/henrichung/epitope_tag/blob/main/scripts/plot_scores.R"
+curl -o "plot_scores.R" "https://github.com/FriedbergLab/EpicTope/blob/main/scripts/plot_scores.R"
 ```
 
 Download "install.R":
 ```bash
-curl -o "install.R" "https://raw.githubusercontent.com/henrichung/epitope_tag/main/scripts/install.R"
+curl -o "install.R" "https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/scripts/install.R"
 ```
 
 Download "config_defaults.R":
 ```bash
-curl -o "config_defaults.R" "https://raw.githubusercontent.com/henrichung/epitope_tag/main/scripts/config_defaults.R"
+curl -o "config_defaults.R" "https://raw.githubusercontent.com/FriedbergLab/EpicTope/main/scripts/config_defaults.R"
 ```
 
 
