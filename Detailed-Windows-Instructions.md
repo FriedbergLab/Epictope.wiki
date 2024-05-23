@@ -240,7 +240,7 @@ curl -o "single_score.R" "https://raw.githubusercontent.com/FriedbergLab/EpicTop
 
 Download "plot_scores.R":
 ```bash
-curl -o "plot_scores.R" "https://github.com/FriedbergLab/EpicTope/blob/main/scripts/plot_scores.R"
+curl -o "plot_scores.R" "https://raw.githubusercontent.com/FriedbergLab/Epictope/main/scripts/plot_scores.R"
 ```
 
 Download "install.R":
